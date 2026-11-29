@@ -134,17 +134,17 @@ impl Avenger for Dhivakar {
 | **Post-credits scene** | iOS and macOS are next. Nobody leaves before the credits end. |
 
 <!-- BRIEFING:START -->
-**📡 Daily mission briefing** · <sub>regenerated Nov 28</sub>
+**📡 Daily mission briefing** · <sub>regenerated Nov 29</sub>
 
-> Whatever it takes: ship it, then fix it upstream.
+> With great compute comes great responsibility.
 
 | | |
 | --- | --- |
-| **Power level** | **Avenger** · 2,473 contributions, 275 pull requests merged |
+| **Power level** | **Avenger** · 2,475 contributions, 275 pull requests merged |
 | **Suit** | **Mark 51** · 51 open-source repositories, 95 releases shipped |
 | **Latest mission** | [Fix QUIC use-after-free during handshake and mp4 heap buffer overflow](https://github.com/nginx/nginx/pull/2020) in [nginx/nginx](https://github.com/nginx/nginx), opened Nov 23 |
 | **Latest drop** | [**hopwyn**](https://github.com/Dhiva-Labs/hopwyn) [`v0.3.1`](https://github.com/Dhiva-Labs/hopwyn/releases/tag/v0.3.1), Nov 24 |
-| **Currently assembling** | [**kilonova**](https://github.com/Dhiva-Labs/kilonova), last push Nov 27 |
+| **Currently assembling** | [**.github**](https://github.com/Dhiva-Labs/.github), last push Nov 28 |
 <!-- BRIEFING:END -->
 
 </details>
