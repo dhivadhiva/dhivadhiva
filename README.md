@@ -134,17 +134,17 @@ impl Avenger for Dhivakar {
 | **Post-credits scene** | iOS and macOS are next. Nobody leaves before the credits end. |
 
 <!-- BRIEFING:START -->
-**📡 Daily mission briefing** · <sub>regenerated Nov 29</sub>
+**📡 Daily mission briefing** · <sub>regenerated Nov 30</sub>
 
-> With great compute comes great responsibility.
+> Multiverse rule: one codebase, every operating system.
 
 | | |
 | --- | --- |
-| **Power level** | **Avenger** · 2,475 contributions, 275 pull requests merged |
+| **Power level** | **Avenger** · 2,499 contributions, 279 pull requests merged |
 | **Suit** | **Mark 51** · 51 open-source repositories, 95 releases shipped |
-| **Latest mission** | [Fix QUIC use-after-free during handshake and mp4 heap buffer overflow](https://github.com/nginx/nginx/pull/2020) in [nginx/nginx](https://github.com/nginx/nginx), opened Nov 23 |
+| **Latest mission** | [Stop adb processes when DroidDeck exits](https://github.com/Dhiva-Labs/DroidDeck/pull/16) in [Dhiva-Labs/DroidDeck](https://github.com/Dhiva-Labs/DroidDeck), merged Nov 30 |
 | **Latest drop** | [**hopwyn**](https://github.com/Dhiva-Labs/hopwyn) [`v0.3.1`](https://github.com/Dhiva-Labs/hopwyn/releases/tag/v0.3.1), Nov 24 |
-| **Currently assembling** | [**.github**](https://github.com/Dhiva-Labs/.github), last push Nov 28 |
+| **Currently assembling** | [**DroidDeck**](https://github.com/Dhiva-Labs/DroidDeck), last push Nov 30 |
 <!-- BRIEFING:END -->
 
 </details>
@@ -191,8 +191,8 @@ impl Avenger for Dhivakar {
 <!-- LANGS:START -->
 <div align="center">
   <sub>Code across 51 Dhiva Labs repositories, by size</sub><br/>
-  <img src="https://img.shields.io/badge/Dart-46.7%25-00B4AB?style=flat-square" alt="Dart" />
-  <img src="https://img.shields.io/badge/Rust-26.5%25-dea584?style=flat-square" alt="Rust" />
+  <img src="https://img.shields.io/badge/Dart-46.9%25-00B4AB?style=flat-square" alt="Dart" />
+  <img src="https://img.shields.io/badge/Rust-26.4%25-dea584?style=flat-square" alt="Rust" />
   <img src="https://img.shields.io/badge/C-6.5%25-555555?style=flat-square" alt="C" />
   <img src="https://img.shields.io/badge/TypeScript-4.3%25-3178c6?style=flat-square" alt="TypeScript" />
   <img src="https://img.shields.io/badge/JavaScript-3.5%25-f1e05a?style=flat-square" alt="JavaScript" />
@@ -211,14 +211,14 @@ impl Avenger for Dhivakar {
 ## ⚡ Recent Activity
 
 <!-- ACTIVITY:START -->
+- 🟣 **Merged** [Stop adb processes when DroidDeck exits](https://github.com/Dhiva-Labs/DroidDeck/pull/16) in [Dhiva-Labs/DroidDeck](https://github.com/Dhiva-Labs/DroidDeck) · <sub>Nov 30</sub>
+- 🟣 **Merged** [Optional AI: MCP agent bridge and built-in assistant, off by default](https://github.com/Dhiva-Labs/DroidDeck/pull/14) in [Dhiva-Labs/DroidDeck](https://github.com/Dhiva-Labs/DroidDeck) · <sub>Nov 29</sub>
+- 🟣 **Merged** [Add Hopwyn to the Ctrl-K palette](https://github.com/dhivadhiva/dhivakar1010.com/pull/10) in [dhivadhiva/dhivakar1010.com](https://github.com/dhivadhiva/dhivakar1010.com) · <sub>Nov 29</sub>
+- 🟣 **Merged** [Refresh 2026-11-30: google/nearby and nginx upstream PRs, repo count](https://github.com/dhivadhiva/dhivakar1010.com/pull/9) in [dhivadhiva/dhivakar1010.com](https://github.com/dhivadhiva/dhivakar1010.com) · <sub>Nov 29</sub>
 - 🟢 **Opened** [Fix QUIC use-after-free during handshake and mp4 heap buffer overflow](https://github.com/nginx/nginx/pull/2020) in [nginx/nginx](https://github.com/nginx/nginx) · <sub>Nov 23</sub>
 - 🟣 **Merged** [Describe Hopwyn's supply-chain checks as they are today](https://github.com/Dhiva-Labs/hopwyn/pull/1) in [Dhiva-Labs/hopwyn](https://github.com/Dhiva-Labs/hopwyn) · <sub>Nov 22</sub>
 - 🟢 **Opened** [Guard IncomingPayloadManager::custom_save_path_ with its mutex](https://github.com/google/nearby/pull/4836) in [google/nearby](https://github.com/google/nearby) · <sub>Nov 20</sub>
 - 🟢 **Opened** [Fix C API endpoint ID conversion, status mapping and Dart options](https://github.com/google/nearby/pull/4835) in [google/nearby](https://github.com/google/nearby) · <sub>Nov 20</sub>
-- 🟢 **Opened** [Bounds-check BLE, Bluetooth and Wi-Fi LAN connection info parsing](https://github.com/google/nearby/pull/4834) in [google/nearby](https://github.com/google/nearby) · <sub>Nov 20</sub>
-- 🟢 **Opened** [Fix Weave multi-packet receive and handshake packet size parsing](https://github.com/google/nearby/pull/4833) in [google/nearby](https://github.com/google/nearby) · <sub>Nov 20</sub>
-- 🟢 **Opened** [Fix URL fragment, port, userinfo and IPv6 parsing and UrlEncode padding](https://github.com/google/nearby/pull/4832) in [google/nearby](https://github.com/google/nearby) · <sub>Nov 20</sub>
-- 🟢 **Opened** [Fix Uuid ordering and the empty-input name-based constructor](https://github.com/google/nearby/pull/4831) in [google/nearby](https://github.com/google/nearby) · <sub>Nov 20</sub>
 <!-- ACTIVITY:END -->
 
 <!-- ===== RELEASES ===== -->
@@ -240,12 +240,12 @@ impl Avenger for Dhivakar {
 
 <!-- FEATURED:START -->
 <div align="center">
-  <a href="https://github.com/Dhiva-Labs/kilonova"><img src="./profile/pin-1.svg" alt="kilonova" /></a>
-  <a href="https://github.com/Dhiva-Labs/hopwyn"><img src="./profile/pin-2.svg" alt="hopwyn" /></a>
-  <a href="https://github.com/Dhiva-Labs/ApiWorkbench"><img src="./profile/pin-3.svg" alt="ApiWorkbench" /></a>
-  <a href="https://github.com/Dhiva-Labs/SecureShellGo"><img src="./profile/pin-4.svg" alt="SecureShellGo" /></a>
-  <a href="https://github.com/Dhiva-Labs/NearShare"><img src="./profile/pin-5.svg" alt="NearShare" /></a>
-  <a href="https://github.com/Dhiva-Labs/Cloakpaste"><img src="./profile/pin-6.svg" alt="Cloakpaste" /></a>
+  <a href="https://github.com/Dhiva-Labs/DroidDeck"><img src="./profile/pin-1.svg" alt="DroidDeck" /></a>
+  <a href="https://github.com/Dhiva-Labs/kilonova"><img src="./profile/pin-2.svg" alt="kilonova" /></a>
+  <a href="https://github.com/Dhiva-Labs/hopwyn"><img src="./profile/pin-3.svg" alt="hopwyn" /></a>
+  <a href="https://github.com/Dhiva-Labs/ApiWorkbench"><img src="./profile/pin-4.svg" alt="ApiWorkbench" /></a>
+  <a href="https://github.com/Dhiva-Labs/SecureShellGo"><img src="./profile/pin-5.svg" alt="SecureShellGo" /></a>
+  <a href="https://github.com/Dhiva-Labs/NearShare"><img src="./profile/pin-6.svg" alt="NearShare" /></a>
 </div>
 
 <p align="center"><sub>Picked daily: the six Dhiva Labs projects with the newest commits</sub></p>
