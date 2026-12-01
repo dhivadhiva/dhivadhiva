@@ -134,17 +134,17 @@ impl Avenger for Dhivakar {
 | **Post-credits scene** | iOS and macOS are next. Nobody leaves before the credits end. |
 
 <!-- BRIEFING:START -->
-**📡 Daily mission briefing** · <sub>regenerated Nov 30</sub>
+**📡 Daily mission briefing** · <sub>regenerated Dec 1</sub>
 
-> Multiverse rule: one codebase, every operating system.
+> A merged upstream PR is the only infinity gauntlet worth wearing.
 
 | | |
 | --- | --- |
-| **Power level** | **Avenger** · 2,499 contributions, 279 pull requests merged |
-| **Suit** | **Mark 51** · 51 open-source repositories, 95 releases shipped |
-| **Latest mission** | [Stop adb processes when DroidDeck exits](https://github.com/Dhiva-Labs/DroidDeck/pull/16) in [Dhiva-Labs/DroidDeck](https://github.com/Dhiva-Labs/DroidDeck), merged Nov 30 |
-| **Latest drop** | [**hopwyn**](https://github.com/Dhiva-Labs/hopwyn) [`v0.3.1`](https://github.com/Dhiva-Labs/hopwyn/releases/tag/v0.3.1), Nov 24 |
-| **Currently assembling** | [**DroidDeck**](https://github.com/Dhiva-Labs/DroidDeck), last push Nov 30 |
+| **Power level** | **Avenger** · 2,532 contributions, 286 pull requests merged |
+| **Suit** | **Mark 51** · 51 open-source repositories, 96 releases shipped |
+| **Latest mission** | [Show screenshots, install command and demo video at the top of the README](https://github.com/Dhiva-Labs/BranchPilot/pull/5) in [Dhiva-Labs/BranchPilot](https://github.com/Dhiva-Labs/BranchPilot), merged Dec 1 |
+| **Latest drop** | [**DroidDeck**](https://github.com/Dhiva-Labs/DroidDeck) [`v1.1.0`](https://github.com/Dhiva-Labs/DroidDeck/releases/tag/v1.1.0), Dec 1 |
+| **Currently assembling** | [**BranchPilot**](https://github.com/Dhiva-Labs/BranchPilot), last push Dec 1 |
 <!-- BRIEFING:END -->
 
 </details>
@@ -211,14 +211,14 @@ impl Avenger for Dhivakar {
 ## ⚡ Recent Activity
 
 <!-- ACTIVITY:START -->
+- 🟣 **Merged** [Show screenshots, install command and demo video at the top of the README](https://github.com/Dhiva-Labs/BranchPilot/pull/5) in [Dhiva-Labs/BranchPilot](https://github.com/Dhiva-Labs/BranchPilot) · <sub>Dec 1</sub>
+- 🟣 **Merged** [Show screenshots, install command and demo video at the top of the README](https://github.com/Dhiva-Labs/Mock_studio/pull/5) in [Dhiva-Labs/Mock_studio](https://github.com/Dhiva-Labs/Mock_studio) · <sub>Dec 1</sub>
+- 🟣 **Merged** [Show screenshots, install command and demo video at the top of the README](https://github.com/Dhiva-Labs/ApiWorkbench/pull/79) in [Dhiva-Labs/ApiWorkbench](https://github.com/Dhiva-Labs/ApiWorkbench) · <sub>Dec 1</sub>
+- 🟣 **Merged** [Add the MIT LICENSE file](https://github.com/Dhiva-Labs/Mock_studio/pull/7) in [Dhiva-Labs/Mock_studio](https://github.com/Dhiva-Labs/Mock_studio) · <sub>Dec 1</sub>
+- 🟣 **Merged** [Add the MIT LICENSE file](https://github.com/Dhiva-Labs/ApiWorkbench/pull/81) in [Dhiva-Labs/ApiWorkbench](https://github.com/Dhiva-Labs/ApiWorkbench) · <sub>Dec 1</sub>
+- 🟣 **Merged** [1.1.0](https://github.com/Dhiva-Labs/DroidDeck/pull/17) in [Dhiva-Labs/DroidDeck](https://github.com/Dhiva-Labs/DroidDeck) · <sub>Nov 30</sub>
+- 🟣 **Merged** [Stop adb through the pipe, never through shell traps](https://github.com/Dhiva-Labs/DroidDeck/pull/19) in [Dhiva-Labs/DroidDeck](https://github.com/Dhiva-Labs/DroidDeck) · <sub>Nov 30</sub>
 - 🟣 **Merged** [Stop adb processes when DroidDeck exits](https://github.com/Dhiva-Labs/DroidDeck/pull/16) in [Dhiva-Labs/DroidDeck](https://github.com/Dhiva-Labs/DroidDeck) · <sub>Nov 30</sub>
-- 🟣 **Merged** [Optional AI: MCP agent bridge and built-in assistant, off by default](https://github.com/Dhiva-Labs/DroidDeck/pull/14) in [Dhiva-Labs/DroidDeck](https://github.com/Dhiva-Labs/DroidDeck) · <sub>Nov 29</sub>
-- 🟣 **Merged** [Add Hopwyn to the Ctrl-K palette](https://github.com/dhivadhiva/dhivakar1010.com/pull/10) in [dhivadhiva/dhivakar1010.com](https://github.com/dhivadhiva/dhivakar1010.com) · <sub>Nov 29</sub>
-- 🟣 **Merged** [Refresh 2026-11-30: google/nearby and nginx upstream PRs, repo count](https://github.com/dhivadhiva/dhivakar1010.com/pull/9) in [dhivadhiva/dhivakar1010.com](https://github.com/dhivadhiva/dhivakar1010.com) · <sub>Nov 29</sub>
-- 🟢 **Opened** [Fix QUIC use-after-free during handshake and mp4 heap buffer overflow](https://github.com/nginx/nginx/pull/2020) in [nginx/nginx](https://github.com/nginx/nginx) · <sub>Nov 23</sub>
-- 🟣 **Merged** [Describe Hopwyn's supply-chain checks as they are today](https://github.com/Dhiva-Labs/hopwyn/pull/1) in [Dhiva-Labs/hopwyn](https://github.com/Dhiva-Labs/hopwyn) · <sub>Nov 22</sub>
-- 🟢 **Opened** [Guard IncomingPayloadManager::custom_save_path_ with its mutex](https://github.com/google/nearby/pull/4836) in [google/nearby](https://github.com/google/nearby) · <sub>Nov 20</sub>
-- 🟢 **Opened** [Fix C API endpoint ID conversion, status mapping and Dart options](https://github.com/google/nearby/pull/4835) in [google/nearby](https://github.com/google/nearby) · <sub>Nov 20</sub>
 <!-- ACTIVITY:END -->
 
 <!-- ===== RELEASES ===== -->
@@ -227,12 +227,12 @@ impl Avenger for Dhivakar {
 <!-- RELEASES:START -->
 | Project | Release | Published |
 | --- | --- | --- |
+| [**DroidDeck**](https://github.com/Dhiva-Labs/DroidDeck) | [`v1.1.0`](https://github.com/Dhiva-Labs/DroidDeck/releases/tag/v1.1.0) | Dec 1 |
 | [**hopwyn**](https://github.com/Dhiva-Labs/hopwyn) | [`v0.3.1`](https://github.com/Dhiva-Labs/hopwyn/releases/tag/v0.3.1) | Nov 24 |
 | [**ApiWorkbench**](https://github.com/Dhiva-Labs/ApiWorkbench) | [`v1.5.0`](https://github.com/Dhiva-Labs/ApiWorkbench/releases/tag/v1.5.0) | Nov 20 |
 | [**SecureShellGo**](https://github.com/Dhiva-Labs/SecureShellGo) | [`v1.8.1`](https://github.com/Dhiva-Labs/SecureShellGo/releases/tag/v1.8.1) | Nov 17 |
 | [**NearShare**](https://github.com/Dhiva-Labs/NearShare) | [`v1.1.0`](https://github.com/Dhiva-Labs/NearShare/releases/tag/v1.1.0) | Nov 13 |
 | [**Cloakpaste**](https://github.com/Dhiva-Labs/Cloakpaste) | [`v0.1.2`](https://github.com/Dhiva-Labs/Cloakpaste/releases/tag/v0.1.2) | Nov 13 |
-| [**circuit_lab**](https://github.com/dhivadhiva/circuit_lab) | [`v1.0.0`](https://github.com/dhivadhiva/circuit_lab/releases/tag/v1.0.0) | Nov 10 |
 <!-- RELEASES:END -->
 
 <!-- ===== FEATURED ===== -->
@@ -240,12 +240,12 @@ impl Avenger for Dhivakar {
 
 <!-- FEATURED:START -->
 <div align="center">
-  <a href="https://github.com/Dhiva-Labs/DroidDeck"><img src="./profile/pin-1.svg" alt="DroidDeck" /></a>
-  <a href="https://github.com/Dhiva-Labs/kilonova"><img src="./profile/pin-2.svg" alt="kilonova" /></a>
-  <a href="https://github.com/Dhiva-Labs/hopwyn"><img src="./profile/pin-3.svg" alt="hopwyn" /></a>
-  <a href="https://github.com/Dhiva-Labs/ApiWorkbench"><img src="./profile/pin-4.svg" alt="ApiWorkbench" /></a>
-  <a href="https://github.com/Dhiva-Labs/SecureShellGo"><img src="./profile/pin-5.svg" alt="SecureShellGo" /></a>
-  <a href="https://github.com/Dhiva-Labs/NearShare"><img src="./profile/pin-6.svg" alt="NearShare" /></a>
+  <a href="https://github.com/Dhiva-Labs/BranchPilot"><img src="./profile/pin-1.svg" alt="BranchPilot" /></a>
+  <a href="https://github.com/Dhiva-Labs/Mock_studio"><img src="./profile/pin-2.svg" alt="Mock_studio" /></a>
+  <a href="https://github.com/Dhiva-Labs/ApiWorkbench"><img src="./profile/pin-3.svg" alt="ApiWorkbench" /></a>
+  <a href="https://github.com/Dhiva-Labs/DroidDeck"><img src="./profile/pin-4.svg" alt="DroidDeck" /></a>
+  <a href="https://github.com/Dhiva-Labs/kilonova"><img src="./profile/pin-5.svg" alt="kilonova" /></a>
+  <a href="https://github.com/Dhiva-Labs/hopwyn"><img src="./profile/pin-6.svg" alt="hopwyn" /></a>
 </div>
 
 <p align="center"><sub>Picked daily: the six Dhiva Labs projects with the newest commits</sub></p>
