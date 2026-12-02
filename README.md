@@ -134,17 +134,17 @@ impl Avenger for Dhivakar {
 | **Post-credits scene** | iOS and macOS are next. Nobody leaves before the credits end. |
 
 <!-- BRIEFING:START -->
-**📡 Daily mission briefing** · <sub>regenerated Dec 1</sub>
+**📡 Daily mission briefing** · <sub>regenerated Dec 2</sub>
 
-> A merged upstream PR is the only infinity gauntlet worth wearing.
+> Found all six stones? Open an issue titled "I have the stones".
 
 | | |
 | --- | --- |
-| **Power level** | **Avenger** · 2,532 contributions, 286 pull requests merged |
+| **Power level** | **Avenger** · 2,536 contributions, 287 pull requests merged |
 | **Suit** | **Mark 51** · 51 open-source repositories, 96 releases shipped |
-| **Latest mission** | [Show screenshots, install command and demo video at the top of the README](https://github.com/Dhiva-Labs/BranchPilot/pull/5) in [Dhiva-Labs/BranchPilot](https://github.com/Dhiva-Labs/BranchPilot), merged Dec 1 |
+| **Latest mission** | [Add an organisation-wide FUNDING.yml](https://github.com/Dhiva-Labs/.github/pull/2) in [Dhiva-Labs/.github](https://github.com/Dhiva-Labs/.github), merged Dec 1 |
 | **Latest drop** | [**DroidDeck**](https://github.com/Dhiva-Labs/DroidDeck) [`v1.1.0`](https://github.com/Dhiva-Labs/DroidDeck/releases/tag/v1.1.0), Dec 1 |
-| **Currently assembling** | [**BranchPilot**](https://github.com/Dhiva-Labs/BranchPilot), last push Dec 1 |
+| **Currently assembling** | [**.github**](https://github.com/Dhiva-Labs/.github), last push Dec 1 |
 <!-- BRIEFING:END -->
 
 </details>
@@ -211,6 +211,7 @@ impl Avenger for Dhivakar {
 ## ⚡ Recent Activity
 
 <!-- ACTIVITY:START -->
+- 🟣 **Merged** [Add an organisation-wide FUNDING.yml](https://github.com/Dhiva-Labs/.github/pull/2) in [Dhiva-Labs/.github](https://github.com/Dhiva-Labs/.github) · <sub>Dec 1</sub>
 - 🟣 **Merged** [Show screenshots, install command and demo video at the top of the README](https://github.com/Dhiva-Labs/BranchPilot/pull/5) in [Dhiva-Labs/BranchPilot](https://github.com/Dhiva-Labs/BranchPilot) · <sub>Dec 1</sub>
 - 🟣 **Merged** [Show screenshots, install command and demo video at the top of the README](https://github.com/Dhiva-Labs/Mock_studio/pull/5) in [Dhiva-Labs/Mock_studio](https://github.com/Dhiva-Labs/Mock_studio) · <sub>Dec 1</sub>
 - 🟣 **Merged** [Show screenshots, install command and demo video at the top of the README](https://github.com/Dhiva-Labs/ApiWorkbench/pull/79) in [Dhiva-Labs/ApiWorkbench](https://github.com/Dhiva-Labs/ApiWorkbench) · <sub>Dec 1</sub>
@@ -218,7 +219,6 @@ impl Avenger for Dhivakar {
 - 🟣 **Merged** [Add the MIT LICENSE file](https://github.com/Dhiva-Labs/ApiWorkbench/pull/81) in [Dhiva-Labs/ApiWorkbench](https://github.com/Dhiva-Labs/ApiWorkbench) · <sub>Dec 1</sub>
 - 🟣 **Merged** [1.1.0](https://github.com/Dhiva-Labs/DroidDeck/pull/17) in [Dhiva-Labs/DroidDeck](https://github.com/Dhiva-Labs/DroidDeck) · <sub>Nov 30</sub>
 - 🟣 **Merged** [Stop adb through the pipe, never through shell traps](https://github.com/Dhiva-Labs/DroidDeck/pull/19) in [Dhiva-Labs/DroidDeck](https://github.com/Dhiva-Labs/DroidDeck) · <sub>Nov 30</sub>
-- 🟣 **Merged** [Stop adb processes when DroidDeck exits](https://github.com/Dhiva-Labs/DroidDeck/pull/16) in [Dhiva-Labs/DroidDeck](https://github.com/Dhiva-Labs/DroidDeck) · <sub>Nov 30</sub>
 <!-- ACTIVITY:END -->
 
 <!-- ===== RELEASES ===== -->
