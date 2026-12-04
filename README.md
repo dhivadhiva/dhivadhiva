@@ -134,17 +134,17 @@ impl Avenger for Dhivakar {
 | **Post-credits scene** | iOS and macOS are next. Nobody leaves before the credits end. |
 
 <!-- BRIEFING:START -->
-**📡 Daily mission briefing** · <sub>regenerated Dec 2</sub>
+**📡 Daily mission briefing** · <sub>regenerated Dec 4</sub>
 
-> Found all six stones? Open an issue titled "I have the stones".
+> J.A.R.V.I.S. runs on GitHub Actions now. He is fine with it.
 
 | | |
 | --- | --- |
-| **Power level** | **Avenger** · 2,536 contributions, 287 pull requests merged |
-| **Suit** | **Mark 51** · 51 open-source repositories, 96 releases shipped |
-| **Latest mission** | [Add an organisation-wide FUNDING.yml](https://github.com/Dhiva-Labs/.github/pull/2) in [Dhiva-Labs/.github](https://github.com/Dhiva-Labs/.github), merged Dec 1 |
-| **Latest drop** | [**DroidDeck**](https://github.com/Dhiva-Labs/DroidDeck) [`v1.1.0`](https://github.com/Dhiva-Labs/DroidDeck/releases/tag/v1.1.0), Dec 1 |
-| **Currently assembling** | [**.github**](https://github.com/Dhiva-Labs/.github), last push Dec 1 |
+| **Power level** | **Avenger** · 2,807 contributions, 292 pull requests merged |
+| **Suit** | **Mark 51** · 51 open-source repositories, 97 releases shipped |
+| **Latest mission** | [Let the job-flow test read jobs.json while Windows swaps it](https://github.com/Dhiva-Labs/SecureShellGo/pull/23) in [Dhiva-Labs/SecureShellGo](https://github.com/Dhiva-Labs/SecureShellGo), merged Dec 3 |
+| **Latest drop** | [**SecureShellGo**](https://github.com/Dhiva-Labs/SecureShellGo) [`v1.8.2`](https://github.com/Dhiva-Labs/SecureShellGo/releases/tag/v1.8.2), Dec 3 |
+| **Currently assembling** | [**SecureShellGo**](https://github.com/Dhiva-Labs/SecureShellGo), last push Dec 3 |
 <!-- BRIEFING:END -->
 
 </details>
@@ -211,14 +211,14 @@ impl Avenger for Dhivakar {
 ## ⚡ Recent Activity
 
 <!-- ACTIVITY:START -->
+- 🟣 **Merged** [Let the job-flow test read jobs.json while Windows swaps it](https://github.com/Dhiva-Labs/SecureShellGo/pull/23) in [Dhiva-Labs/SecureShellGo](https://github.com/Dhiva-Labs/SecureShellGo) · <sub>Dec 3</sub>
+- 🟣 **Merged** [Release 1.8.2](https://github.com/Dhiva-Labs/SecureShellGo/pull/22) in [Dhiva-Labs/SecureShellGo](https://github.com/Dhiva-Labs/SecureShellGo) · <sub>Dec 3</sub>
+- 🟣 **Merged** [Draw the terminal key bar's arrows as icons](https://github.com/Dhiva-Labs/SecureShellGo/pull/21) in [Dhiva-Labs/SecureShellGo](https://github.com/Dhiva-Labs/SecureShellGo) · <sub>Dec 3</sub>
+- 🟣 **Merged** [Keep the remote desktop its size when the phone keyboard comes up](https://github.com/Dhiva-Labs/SecureShellGo/pull/20) in [Dhiva-Labs/SecureShellGo](https://github.com/Dhiva-Labs/SecureShellGo) · <sub>Dec 3</sub>
+- 🟣 **Merged** [Lay the remote desktop out sideways on a phone held sideways](https://github.com/Dhiva-Labs/SecureShellGo/pull/19) in [Dhiva-Labs/SecureShellGo](https://github.com/Dhiva-Labs/SecureShellGo) · <sub>Dec 3</sub>
 - 🟣 **Merged** [Add an organisation-wide FUNDING.yml](https://github.com/Dhiva-Labs/.github/pull/2) in [Dhiva-Labs/.github](https://github.com/Dhiva-Labs/.github) · <sub>Dec 1</sub>
 - 🟣 **Merged** [Show screenshots, install command and demo video at the top of the README](https://github.com/Dhiva-Labs/BranchPilot/pull/5) in [Dhiva-Labs/BranchPilot](https://github.com/Dhiva-Labs/BranchPilot) · <sub>Dec 1</sub>
 - 🟣 **Merged** [Show screenshots, install command and demo video at the top of the README](https://github.com/Dhiva-Labs/Mock_studio/pull/5) in [Dhiva-Labs/Mock_studio](https://github.com/Dhiva-Labs/Mock_studio) · <sub>Dec 1</sub>
-- 🟣 **Merged** [Show screenshots, install command and demo video at the top of the README](https://github.com/Dhiva-Labs/ApiWorkbench/pull/79) in [Dhiva-Labs/ApiWorkbench](https://github.com/Dhiva-Labs/ApiWorkbench) · <sub>Dec 1</sub>
-- 🟣 **Merged** [Add the MIT LICENSE file](https://github.com/Dhiva-Labs/Mock_studio/pull/7) in [Dhiva-Labs/Mock_studio](https://github.com/Dhiva-Labs/Mock_studio) · <sub>Dec 1</sub>
-- 🟣 **Merged** [Add the MIT LICENSE file](https://github.com/Dhiva-Labs/ApiWorkbench/pull/81) in [Dhiva-Labs/ApiWorkbench](https://github.com/Dhiva-Labs/ApiWorkbench) · <sub>Dec 1</sub>
-- 🟣 **Merged** [1.1.0](https://github.com/Dhiva-Labs/DroidDeck/pull/17) in [Dhiva-Labs/DroidDeck](https://github.com/Dhiva-Labs/DroidDeck) · <sub>Nov 30</sub>
-- 🟣 **Merged** [Stop adb through the pipe, never through shell traps](https://github.com/Dhiva-Labs/DroidDeck/pull/19) in [Dhiva-Labs/DroidDeck](https://github.com/Dhiva-Labs/DroidDeck) · <sub>Nov 30</sub>
 <!-- ACTIVITY:END -->
 
 <!-- ===== RELEASES ===== -->
@@ -227,10 +227,10 @@ impl Avenger for Dhivakar {
 <!-- RELEASES:START -->
 | Project | Release | Published |
 | --- | --- | --- |
+| [**SecureShellGo**](https://github.com/Dhiva-Labs/SecureShellGo) | [`v1.8.2`](https://github.com/Dhiva-Labs/SecureShellGo/releases/tag/v1.8.2) | Dec 3 |
 | [**DroidDeck**](https://github.com/Dhiva-Labs/DroidDeck) | [`v1.1.0`](https://github.com/Dhiva-Labs/DroidDeck/releases/tag/v1.1.0) | Dec 1 |
 | [**hopwyn**](https://github.com/Dhiva-Labs/hopwyn) | [`v0.3.1`](https://github.com/Dhiva-Labs/hopwyn/releases/tag/v0.3.1) | Nov 24 |
 | [**ApiWorkbench**](https://github.com/Dhiva-Labs/ApiWorkbench) | [`v1.5.0`](https://github.com/Dhiva-Labs/ApiWorkbench/releases/tag/v1.5.0) | Nov 20 |
-| [**SecureShellGo**](https://github.com/Dhiva-Labs/SecureShellGo) | [`v1.8.1`](https://github.com/Dhiva-Labs/SecureShellGo/releases/tag/v1.8.1) | Nov 17 |
 | [**NearShare**](https://github.com/Dhiva-Labs/NearShare) | [`v1.1.0`](https://github.com/Dhiva-Labs/NearShare/releases/tag/v1.1.0) | Nov 13 |
 | [**Cloakpaste**](https://github.com/Dhiva-Labs/Cloakpaste) | [`v0.1.2`](https://github.com/Dhiva-Labs/Cloakpaste/releases/tag/v0.1.2) | Nov 13 |
 <!-- RELEASES:END -->
@@ -240,12 +240,12 @@ impl Avenger for Dhivakar {
 
 <!-- FEATURED:START -->
 <div align="center">
-  <a href="https://github.com/Dhiva-Labs/BranchPilot"><img src="./profile/pin-1.svg" alt="BranchPilot" /></a>
-  <a href="https://github.com/Dhiva-Labs/Mock_studio"><img src="./profile/pin-2.svg" alt="Mock_studio" /></a>
+  <a href="https://github.com/Dhiva-Labs/SecureShellGo"><img src="./profile/pin-1.svg" alt="SecureShellGo" /></a>
+  <a href="https://github.com/Dhiva-Labs/rover_explorer"><img src="./profile/pin-2.svg" alt="rover_explorer" /></a>
   <a href="https://github.com/Dhiva-Labs/ApiWorkbench"><img src="./profile/pin-3.svg" alt="ApiWorkbench" /></a>
-  <a href="https://github.com/Dhiva-Labs/DroidDeck"><img src="./profile/pin-4.svg" alt="DroidDeck" /></a>
-  <a href="https://github.com/Dhiva-Labs/kilonova"><img src="./profile/pin-5.svg" alt="kilonova" /></a>
-  <a href="https://github.com/Dhiva-Labs/hopwyn"><img src="./profile/pin-6.svg" alt="hopwyn" /></a>
+  <a href="https://github.com/Dhiva-Labs/WinBridge"><img src="./profile/pin-4.svg" alt="WinBridge" /></a>
+  <a href="https://github.com/Dhiva-Labs/FlintBrowser"><img src="./profile/pin-5.svg" alt="FlintBrowser" /></a>
+  <a href="https://github.com/Dhiva-Labs/DroidDeck"><img src="./profile/pin-6.svg" alt="DroidDeck" /></a>
 </div>
 
 <p align="center"><sub>Picked daily: the six Dhiva Labs projects with the newest commits</sub></p>
