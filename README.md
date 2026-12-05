@@ -134,9 +134,9 @@ impl Avenger for Dhivakar {
 | **Post-credits scene** | iOS and macOS are next. Nobody leaves before the credits end. |
 
 <!-- BRIEFING:START -->
-**📡 Daily mission briefing** · <sub>regenerated Dec 4</sub>
+**📡 Daily mission briefing** · <sub>regenerated Dec 5</sub>
 
-> J.A.R.V.I.S. runs on GitHub Actions now. He is fine with it.
+> The suit is nanotech. It is also 44% Dart.
 
 | | |
 | --- | --- |
@@ -144,7 +144,7 @@ impl Avenger for Dhivakar {
 | **Suit** | **Mark 51** · 51 open-source repositories, 97 releases shipped |
 | **Latest mission** | [Let the job-flow test read jobs.json while Windows swaps it](https://github.com/Dhiva-Labs/SecureShellGo/pull/23) in [Dhiva-Labs/SecureShellGo](https://github.com/Dhiva-Labs/SecureShellGo), merged Dec 3 |
 | **Latest drop** | [**SecureShellGo**](https://github.com/Dhiva-Labs/SecureShellGo) [`v1.8.2`](https://github.com/Dhiva-Labs/SecureShellGo/releases/tag/v1.8.2), Dec 3 |
-| **Currently assembling** | [**SecureShellGo**](https://github.com/Dhiva-Labs/SecureShellGo), last push Dec 3 |
+| **Currently assembling** | [**kilonova**](https://github.com/Dhiva-Labs/kilonova), last push Dec 4 |
 <!-- BRIEFING:END -->
 
 </details>
@@ -240,12 +240,12 @@ impl Avenger for Dhivakar {
 
 <!-- FEATURED:START -->
 <div align="center">
-  <a href="https://github.com/Dhiva-Labs/SecureShellGo"><img src="./profile/pin-1.svg" alt="SecureShellGo" /></a>
-  <a href="https://github.com/Dhiva-Labs/rover_explorer"><img src="./profile/pin-2.svg" alt="rover_explorer" /></a>
-  <a href="https://github.com/Dhiva-Labs/ApiWorkbench"><img src="./profile/pin-3.svg" alt="ApiWorkbench" /></a>
-  <a href="https://github.com/Dhiva-Labs/WinBridge"><img src="./profile/pin-4.svg" alt="WinBridge" /></a>
-  <a href="https://github.com/Dhiva-Labs/FlintBrowser"><img src="./profile/pin-5.svg" alt="FlintBrowser" /></a>
-  <a href="https://github.com/Dhiva-Labs/DroidDeck"><img src="./profile/pin-6.svg" alt="DroidDeck" /></a>
+  <a href="https://github.com/Dhiva-Labs/kilonova"><img src="./profile/pin-1.svg" alt="kilonova" /></a>
+  <a href="https://github.com/Dhiva-Labs/SecureShellGo"><img src="./profile/pin-2.svg" alt="SecureShellGo" /></a>
+  <a href="https://github.com/Dhiva-Labs/rover_explorer"><img src="./profile/pin-3.svg" alt="rover_explorer" /></a>
+  <a href="https://github.com/Dhiva-Labs/ApiWorkbench"><img src="./profile/pin-4.svg" alt="ApiWorkbench" /></a>
+  <a href="https://github.com/Dhiva-Labs/WinBridge"><img src="./profile/pin-5.svg" alt="WinBridge" /></a>
+  <a href="https://github.com/Dhiva-Labs/FlintBrowser"><img src="./profile/pin-6.svg" alt="FlintBrowser" /></a>
 </div>
 
 <p align="center"><sub>Picked daily: the six Dhiva Labs projects with the newest commits</sub></p>
