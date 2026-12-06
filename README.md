@@ -134,9 +134,9 @@ impl Avenger for Dhivakar {
 | **Post-credits scene** | iOS and macOS are next. Nobody leaves before the credits end. |
 
 <!-- BRIEFING:START -->
-**📡 Daily mission briefing** · <sub>regenerated Dec 5</sub>
+**📡 Daily mission briefing** · <sub>regenerated Dec 6</sub>
 
-> The suit is nanotech. It is also 44% Dart.
+> Mark I was built in a cave. Mark 49 was built in Chennai.
 
 | | |
 | --- | --- |
@@ -144,7 +144,7 @@ impl Avenger for Dhivakar {
 | **Suit** | **Mark 51** · 51 open-source repositories, 97 releases shipped |
 | **Latest mission** | [Let the job-flow test read jobs.json while Windows swaps it](https://github.com/Dhiva-Labs/SecureShellGo/pull/23) in [Dhiva-Labs/SecureShellGo](https://github.com/Dhiva-Labs/SecureShellGo), merged Dec 3 |
 | **Latest drop** | [**SecureShellGo**](https://github.com/Dhiva-Labs/SecureShellGo) [`v1.8.2`](https://github.com/Dhiva-Labs/SecureShellGo/releases/tag/v1.8.2), Dec 3 |
-| **Currently assembling** | [**kilonova**](https://github.com/Dhiva-Labs/kilonova), last push Dec 4 |
+| **Currently assembling** | [**.github**](https://github.com/Dhiva-Labs/.github), last push Dec 5 |
 <!-- BRIEFING:END -->
 
 </details>
