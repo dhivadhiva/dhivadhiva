@@ -134,17 +134,17 @@ impl Avenger for Dhivakar {
 | **Post-credits scene** | iOS and macOS are next. Nobody leaves before the credits end. |
 
 <!-- BRIEFING:START -->
-**📡 Daily mission briefing** · <sub>regenerated Dec 6</sub>
+**📡 Daily mission briefing** · <sub>regenerated Dec 7</sub>
 
-> Mark I was built in a cave. Mark 49 was built in Chennai.
+> Repulsors charged. Lints at zero. Deploying.
 
 | | |
 | --- | --- |
-| **Power level** | **Avenger** · 2,807 contributions, 292 pull requests merged |
+| **Power level** | **Avenger** · 2,810 contributions, 293 pull requests merged |
 | **Suit** | **Mark 51** · 51 open-source repositories, 97 releases shipped |
-| **Latest mission** | [Let the job-flow test read jobs.json while Windows swaps it](https://github.com/Dhiva-Labs/SecureShellGo/pull/23) in [Dhiva-Labs/SecureShellGo](https://github.com/Dhiva-Labs/SecureShellGo), merged Dec 3 |
+| **Latest mission** | [Replace the résumé page with the v3 résumé](https://github.com/dhivadhiva/dhivakar1010.com/pull/11) in [dhivadhiva/dhivakar1010.com](https://github.com/dhivadhiva/dhivakar1010.com), merged Dec 6 |
 | **Latest drop** | [**SecureShellGo**](https://github.com/Dhiva-Labs/SecureShellGo) [`v1.8.2`](https://github.com/Dhiva-Labs/SecureShellGo/releases/tag/v1.8.2), Dec 3 |
-| **Currently assembling** | [**.github**](https://github.com/Dhiva-Labs/.github), last push Dec 5 |
+| **Currently assembling** | [**.github**](https://github.com/Dhiva-Labs/.github), last push Dec 6 |
 <!-- BRIEFING:END -->
 
 </details>
@@ -211,6 +211,7 @@ impl Avenger for Dhivakar {
 ## ⚡ Recent Activity
 
 <!-- ACTIVITY:START -->
+- 🟣 **Merged** [Replace the résumé page with the v3 résumé](https://github.com/dhivadhiva/dhivakar1010.com/pull/11) in [dhivadhiva/dhivakar1010.com](https://github.com/dhivadhiva/dhivakar1010.com) · <sub>Dec 6</sub>
 - 🟣 **Merged** [Let the job-flow test read jobs.json while Windows swaps it](https://github.com/Dhiva-Labs/SecureShellGo/pull/23) in [Dhiva-Labs/SecureShellGo](https://github.com/Dhiva-Labs/SecureShellGo) · <sub>Dec 3</sub>
 - 🟣 **Merged** [Release 1.8.2](https://github.com/Dhiva-Labs/SecureShellGo/pull/22) in [Dhiva-Labs/SecureShellGo](https://github.com/Dhiva-Labs/SecureShellGo) · <sub>Dec 3</sub>
 - 🟣 **Merged** [Draw the terminal key bar's arrows as icons](https://github.com/Dhiva-Labs/SecureShellGo/pull/21) in [Dhiva-Labs/SecureShellGo](https://github.com/Dhiva-Labs/SecureShellGo) · <sub>Dec 3</sub>
@@ -218,7 +219,6 @@ impl Avenger for Dhivakar {
 - 🟣 **Merged** [Lay the remote desktop out sideways on a phone held sideways](https://github.com/Dhiva-Labs/SecureShellGo/pull/19) in [Dhiva-Labs/SecureShellGo](https://github.com/Dhiva-Labs/SecureShellGo) · <sub>Dec 3</sub>
 - 🟣 **Merged** [Add an organisation-wide FUNDING.yml](https://github.com/Dhiva-Labs/.github/pull/2) in [Dhiva-Labs/.github](https://github.com/Dhiva-Labs/.github) · <sub>Dec 1</sub>
 - 🟣 **Merged** [Show screenshots, install command and demo video at the top of the README](https://github.com/Dhiva-Labs/BranchPilot/pull/5) in [Dhiva-Labs/BranchPilot](https://github.com/Dhiva-Labs/BranchPilot) · <sub>Dec 1</sub>
-- 🟣 **Merged** [Show screenshots, install command and demo video at the top of the README](https://github.com/Dhiva-Labs/Mock_studio/pull/5) in [Dhiva-Labs/Mock_studio](https://github.com/Dhiva-Labs/Mock_studio) · <sub>Dec 1</sub>
 <!-- ACTIVITY:END -->
 
 <!-- ===== RELEASES ===== -->
