@@ -134,9 +134,9 @@ impl Avenger for Dhivakar {
 | **Post-credits scene** | iOS and macOS are next. Nobody leaves before the credits end. |
 
 <!-- BRIEFING:START -->
-**📡 Daily mission briefing** · <sub>regenerated Dec 8</sub>
+**📡 Daily mission briefing** · <sub>regenerated Dec 9</sub>
 
-> Hint: six stones are hiding above this dossier. Hover each one.
+> Hint: the footer has a post-credits scene. Hover over it.
 
 | | |
 | --- | --- |
@@ -144,7 +144,7 @@ impl Avenger for Dhivakar {
 | **Suit** | **Mark 51** · 51 open-source repositories, 97 releases shipped |
 | **Latest mission** | [Replace the résumé page with the v3 résumé](https://github.com/dhivadhiva/dhivakar1010.com/pull/11) in [dhivadhiva/dhivakar1010.com](https://github.com/dhivadhiva/dhivakar1010.com), merged Dec 6 |
 | **Latest drop** | [**SecureShellGo**](https://github.com/Dhiva-Labs/SecureShellGo) [`v1.8.2`](https://github.com/Dhiva-Labs/SecureShellGo/releases/tag/v1.8.2), Dec 3 |
-| **Currently assembling** | [**.github**](https://github.com/Dhiva-Labs/.github), last push Dec 7 |
+| **Currently assembling** | [**.github**](https://github.com/Dhiva-Labs/.github), last push Dec 8 |
 <!-- BRIEFING:END -->
 
 </details>
