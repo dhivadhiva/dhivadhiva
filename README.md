@@ -134,17 +134,17 @@ impl Avenger for Dhivakar {
 | **Post-credits scene** | iOS and macOS are next. Nobody leaves before the credits end. |
 
 <!-- BRIEFING:START -->
-**📡 Daily mission briefing** · <sub>regenerated Dec 9</sub>
+**📡 Daily mission briefing** · <sub>regenerated Dec 10</sub>
 
-> Hint: the footer has a post-credits scene. Hover over it.
+> Hint: the source of this README has a Level 7 message at the very top.
 
 | | |
 | --- | --- |
-| **Power level** | **Avenger** · 2,810 contributions, 293 pull requests merged |
+| **Power level** | **Avenger** · 2,812 contributions, 293 pull requests merged |
 | **Suit** | **Mark 51** · 51 open-source repositories, 97 releases shipped |
-| **Latest mission** | [Replace the résumé page with the v3 résumé](https://github.com/dhivadhiva/dhivakar1010.com/pull/11) in [dhivadhiva/dhivakar1010.com](https://github.com/dhivadhiva/dhivakar1010.com), merged Dec 6 |
+| **Latest mission** | [Fix QUIC use-after-free during handshake and mp4 heap buffer overflow](https://github.com/nginx/nginx/pull/2020) in [nginx/nginx](https://github.com/nginx/nginx), closed Dec 9 |
 | **Latest drop** | [**SecureShellGo**](https://github.com/Dhiva-Labs/SecureShellGo) [`v1.8.2`](https://github.com/Dhiva-Labs/SecureShellGo/releases/tag/v1.8.2), Dec 3 |
-| **Currently assembling** | [**.github**](https://github.com/Dhiva-Labs/.github), last push Dec 8 |
+| **Currently assembling** | [**.github**](https://github.com/Dhiva-Labs/.github), last push Dec 9 |
 <!-- BRIEFING:END -->
 
 </details>
@@ -211,6 +211,7 @@ impl Avenger for Dhivakar {
 ## ⚡ Recent Activity
 
 <!-- ACTIVITY:START -->
+- 🔴 **Closed** [Fix QUIC use-after-free during handshake and mp4 heap buffer overflow](https://github.com/nginx/nginx/pull/2020) in [nginx/nginx](https://github.com/nginx/nginx) · <sub>Dec 9</sub>
 - 🟣 **Merged** [Replace the résumé page with the v3 résumé](https://github.com/dhivadhiva/dhivakar1010.com/pull/11) in [dhivadhiva/dhivakar1010.com](https://github.com/dhivadhiva/dhivakar1010.com) · <sub>Dec 6</sub>
 - 🟣 **Merged** [Let the job-flow test read jobs.json while Windows swaps it](https://github.com/Dhiva-Labs/SecureShellGo/pull/23) in [Dhiva-Labs/SecureShellGo](https://github.com/Dhiva-Labs/SecureShellGo) · <sub>Dec 3</sub>
 - 🟣 **Merged** [Release 1.8.2](https://github.com/Dhiva-Labs/SecureShellGo/pull/22) in [Dhiva-Labs/SecureShellGo](https://github.com/Dhiva-Labs/SecureShellGo) · <sub>Dec 3</sub>
@@ -218,7 +219,6 @@ impl Avenger for Dhivakar {
 - 🟣 **Merged** [Keep the remote desktop its size when the phone keyboard comes up](https://github.com/Dhiva-Labs/SecureShellGo/pull/20) in [Dhiva-Labs/SecureShellGo](https://github.com/Dhiva-Labs/SecureShellGo) · <sub>Dec 3</sub>
 - 🟣 **Merged** [Lay the remote desktop out sideways on a phone held sideways](https://github.com/Dhiva-Labs/SecureShellGo/pull/19) in [Dhiva-Labs/SecureShellGo](https://github.com/Dhiva-Labs/SecureShellGo) · <sub>Dec 3</sub>
 - 🟣 **Merged** [Add an organisation-wide FUNDING.yml](https://github.com/Dhiva-Labs/.github/pull/2) in [Dhiva-Labs/.github](https://github.com/Dhiva-Labs/.github) · <sub>Dec 1</sub>
-- 🟣 **Merged** [Show screenshots, install command and demo video at the top of the README](https://github.com/Dhiva-Labs/BranchPilot/pull/5) in [Dhiva-Labs/BranchPilot](https://github.com/Dhiva-Labs/BranchPilot) · <sub>Dec 1</sub>
 <!-- ACTIVITY:END -->
 
 <!-- ===== RELEASES ===== -->
@@ -469,7 +469,7 @@ sudo snap install apiworkbench
 Pull requests sent upstream to the organizations whose code I build on, grouped by organization with merged work first. Hover a logo for the count, or click it for the pull requests. The table is generated from GitHub every day, so new ones show up here on their own; pull requests closed without a merge are left out.
 
 <!-- UPSTREAM:START -->
-**14 merged** and **24 in review**, across **14 projects** at **9 organizations**: Monero, Google, Rune, rust-lang, Microsoft, Discord, Coinbase, Base and nginx.
+**14 merged** and **23 in review**, across **13 projects** at **8 organizations**: Monero, Google, Rune, rust-lang, Microsoft, Discord, Coinbase and Base.
 
 <p align="center">
   <a href="https://github.com/search?q=is%3Apr%20author%3Adhivadhiva%20repo%3Avtnerd/monero-lws%20repo%3Aseraphis-migration/monero%20repo%3Amonero-project/monero&type=pullrequests" title="Monero · 9 merged, 3 in review"><img src="https://github.com/monero-project.png?size=88" width="44" height="44" alt="Monero" /></a>&nbsp;&nbsp;
@@ -480,7 +480,6 @@ Pull requests sent upstream to the organizations whose code I build on, grouped 
   <a href="https://github.com/search?q=is%3Apr%20author%3Adhivadhiva%20repo%3Adiscord/embedded-app-sdk&type=pullrequests" title="Discord · 0 merged, 1 in review"><img src="https://github.com/discord.png?size=88" width="44" height="44" alt="Discord" /></a>&nbsp;&nbsp;
   <a href="https://github.com/search?q=is%3Apr%20author%3Adhivadhiva%20repo%3Acoinbase/coinbase-wallet-sdk&type=pullrequests" title="Coinbase · 0 merged, 1 in review"><img src="https://github.com/coinbase.png?size=88" width="44" height="44" alt="Coinbase" /></a>&nbsp;&nbsp;
   <a href="https://github.com/search?q=is%3Apr%20author%3Adhivadhiva%20repo%3Abase/account-sdk&type=pullrequests" title="Base · 0 merged, 1 in review"><img src="https://github.com/base.png?size=88" width="44" height="44" alt="Base" /></a>&nbsp;&nbsp;
-  <a href="https://github.com/search?q=is%3Apr%20author%3Adhivadhiva%20repo%3Anginx/nginx&type=pullrequests" title="nginx · 0 merged, 1 in review"><img src="https://github.com/nginx.png?size=88" width="44" height="44" alt="nginx" /></a>&nbsp;&nbsp;
 </p>
 
 | Organization | Project | Pull request | Status |
@@ -522,7 +521,6 @@ Pull requests sent upstream to the organizations whose code I build on, grouped 
 | <img src="https://github.com/discord.png?size=40" width="20" height="20" alt="Discord" /> **Discord** | [**discord/embedded-app-sdk**](https://github.com/discord/embedded-app-sdk/pulls?q=is%3Apr+author%3Adhivadhiva) | Keep XHR requests async when patchUrlMappings wraps a two-argument open | [![](https://img.shields.io/github/issues/detail/state/discord/embedded-app-sdk/394?style=flat-square&label=%23394)](https://github.com/discord/embedded-app-sdk/pull/394) |
 | <img src="https://github.com/coinbase.png?size=40" width="20" height="20" alt="Coinbase" /> **Coinbase** | [**coinbase/coinbase-wallet-sdk**](https://github.com/coinbase/coinbase-wallet-sdk/pulls?q=is%3Apr+author%3Adhivadhiva) | Keep analytics errors out of the app console | [![](https://img.shields.io/github/issues/detail/state/coinbase/coinbase-wallet-sdk/1938?style=flat-square&label=%231938)](https://github.com/coinbase/coinbase-wallet-sdk/pull/1938) |
 | <img src="https://github.com/base.png?size=40" width="20" height="20" alt="Base" /> **Base** | [**base/account-sdk**](https://github.com/base/account-sdk/pulls?q=is%3Apr+author%3Adhivadhiva) | Keep analytics errors out of the app console | [![](https://img.shields.io/github/issues/detail/state/base/account-sdk/421?style=flat-square&label=%23421)](https://github.com/base/account-sdk/pull/421) |
-| <img src="https://github.com/nginx.png?size=40" width="20" height="20" alt="nginx" /> **nginx** | [**nginx/nginx**](https://github.com/nginx/nginx/pulls?q=is%3Apr+author%3Adhivadhiva) | Fix QUIC use-after-free during handshake and mp4 heap buffer overflow | [![](https://img.shields.io/github/issues/detail/state/nginx/nginx/2020?style=flat-square&label=%232020)](https://github.com/nginx/nginx/pull/2020) |
 <!-- UPSTREAM:END -->
 
 <!-- ===== SPONSOR ===== -->
