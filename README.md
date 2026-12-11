@@ -134,17 +134,17 @@ impl Avenger for Dhivakar {
 | **Post-credits scene** | iOS and macOS are next. Nobody leaves before the credits end. |
 
 <!-- BRIEFING:START -->
-**📡 Daily mission briefing** · <sub>regenerated Dec 10</sub>
+**📡 Daily mission briefing** · <sub>regenerated Dec 11</sub>
 
-> Hint: the source of this README has a Level 7 message at the very top.
+> Debugging is just time travel with a worse interface.
 
 | | |
 | --- | --- |
-| **Power level** | **Avenger** · 2,812 contributions, 293 pull requests merged |
-| **Suit** | **Mark 51** · 51 open-source repositories, 97 releases shipped |
+| **Power level** | **Avenger** · 2,813 contributions, 293 pull requests merged |
+| **Suit** | **Mark 52** · 52 open-source repositories, 97 releases shipped |
 | **Latest mission** | [Fix QUIC use-after-free during handshake and mp4 heap buffer overflow](https://github.com/nginx/nginx/pull/2020) in [nginx/nginx](https://github.com/nginx/nginx), closed Dec 9 |
 | **Latest drop** | [**SecureShellGo**](https://github.com/Dhiva-Labs/SecureShellGo) [`v1.8.2`](https://github.com/Dhiva-Labs/SecureShellGo/releases/tag/v1.8.2), Dec 3 |
-| **Currently assembling** | [**.github**](https://github.com/Dhiva-Labs/.github), last push Dec 9 |
+| **Currently assembling** | [**.github**](https://github.com/Dhiva-Labs/.github), last push Dec 10 |
 <!-- BRIEFING:END -->
 
 </details>
@@ -190,15 +190,15 @@ impl Avenger for Dhivakar {
 
 <!-- LANGS:START -->
 <div align="center">
-  <sub>Code across 51 Dhiva Labs repositories, by size</sub><br/>
-  <img src="https://img.shields.io/badge/Dart-46.9%25-00B4AB?style=flat-square" alt="Dart" />
-  <img src="https://img.shields.io/badge/Rust-26.4%25-dea584?style=flat-square" alt="Rust" />
+  <sub>Code across 52 Dhiva Labs repositories, by size</sub><br/>
+  <img src="https://img.shields.io/badge/Dart-46.6%25-00B4AB?style=flat-square" alt="Dart" />
+  <img src="https://img.shields.io/badge/Rust-26.2%25-dea584?style=flat-square" alt="Rust" />
   <img src="https://img.shields.io/badge/C-6.5%25-555555?style=flat-square" alt="C" />
   <img src="https://img.shields.io/badge/TypeScript-4.3%25-3178c6?style=flat-square" alt="TypeScript" />
   <img src="https://img.shields.io/badge/JavaScript-3.5%25-f1e05a?style=flat-square" alt="JavaScript" />
   <img src="https://img.shields.io/badge/Python-2.7%25-3572A5?style=flat-square" alt="Python" />
   <img src="https://img.shields.io/badge/Shell-2.6%25-89e051?style=flat-square" alt="Shell" />
-  <img src="https://img.shields.io/badge/C%2B%2B-1.9%25-f34b7d?style=flat-square" alt="C++" />
+  <img src="https://img.shields.io/badge/Go-2.1%25-00ADD8?style=flat-square" alt="Go" />
 </div>
 <!-- LANGS:END -->
 
@@ -240,12 +240,12 @@ impl Avenger for Dhivakar {
 
 <!-- FEATURED:START -->
 <div align="center">
-  <a href="https://github.com/Dhiva-Labs/kilonova"><img src="./profile/pin-1.svg" alt="kilonova" /></a>
-  <a href="https://github.com/Dhiva-Labs/SecureShellGo"><img src="./profile/pin-2.svg" alt="SecureShellGo" /></a>
-  <a href="https://github.com/Dhiva-Labs/rover_explorer"><img src="./profile/pin-3.svg" alt="rover_explorer" /></a>
-  <a href="https://github.com/Dhiva-Labs/ApiWorkbench"><img src="./profile/pin-4.svg" alt="ApiWorkbench" /></a>
-  <a href="https://github.com/Dhiva-Labs/WinBridge"><img src="./profile/pin-5.svg" alt="WinBridge" /></a>
-  <a href="https://github.com/Dhiva-Labs/FlintBrowser"><img src="./profile/pin-6.svg" alt="FlintBrowser" /></a>
+  <a href="https://github.com/Dhiva-Labs/pq-tls-proxy"><img src="./profile/pin-1.svg" alt="pq-tls-proxy" /></a>
+  <a href="https://github.com/Dhiva-Labs/kilonova"><img src="./profile/pin-2.svg" alt="kilonova" /></a>
+  <a href="https://github.com/Dhiva-Labs/SecureShellGo"><img src="./profile/pin-3.svg" alt="SecureShellGo" /></a>
+  <a href="https://github.com/Dhiva-Labs/rover_explorer"><img src="./profile/pin-4.svg" alt="rover_explorer" /></a>
+  <a href="https://github.com/Dhiva-Labs/ApiWorkbench"><img src="./profile/pin-5.svg" alt="ApiWorkbench" /></a>
+  <a href="https://github.com/Dhiva-Labs/WinBridge"><img src="./profile/pin-6.svg" alt="WinBridge" /></a>
 </div>
 
 <p align="center"><sub>Picked daily: the six Dhiva Labs projects with the newest commits</sub></p>
