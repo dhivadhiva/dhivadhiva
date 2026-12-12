@@ -134,17 +134,17 @@ impl Avenger for Dhivakar {
 | **Post-credits scene** | iOS and macOS are next. Nobody leaves before the credits end. |
 
 <!-- BRIEFING:START -->
-**📡 Daily mission briefing** · <sub>regenerated Dec 11</sub>
+**📡 Daily mission briefing** · <sub>regenerated Dec 12</sub>
 
-> Debugging is just time travel with a worse interface.
+> Rust is the arc reactor. Flutter is the suit. Coffee is the vibranium.
 
 | | |
 | --- | --- |
-| **Power level** | **Avenger** · 2,813 contributions, 293 pull requests merged |
-| **Suit** | **Mark 52** · 52 open-source repositories, 97 releases shipped |
-| **Latest mission** | [Fix QUIC use-after-free during handshake and mp4 heap buffer overflow](https://github.com/nginx/nginx/pull/2020) in [nginx/nginx](https://github.com/nginx/nginx), closed Dec 9 |
-| **Latest drop** | [**SecureShellGo**](https://github.com/Dhiva-Labs/SecureShellGo) [`v1.8.2`](https://github.com/Dhiva-Labs/SecureShellGo/releases/tag/v1.8.2), Dec 3 |
-| **Currently assembling** | [**.github**](https://github.com/Dhiva-Labs/.github), last push Dec 10 |
+| **Power level** | **Avenger** · 2,865 contributions, 296 pull requests merged |
+| **Suit** | **Mark 53** · 53 open-source repositories, 99 releases shipped |
+| **Latest mission** | [Put the AI Bridge alias on the app itself in the Store package](https://github.com/Dhiva-Labs/SecureShellGo/pull/26) in [Dhiva-Labs/SecureShellGo](https://github.com/Dhiva-Labs/SecureShellGo), merged Dec 11 |
+| **Latest drop** | [**Biclutch**](https://github.com/Dhiva-Labs/Biclutch) [`v0.1.0`](https://github.com/Dhiva-Labs/Biclutch/releases/tag/v0.1.0), Dec 11 |
+| **Currently assembling** | [**SecureShellGo**](https://github.com/Dhiva-Labs/SecureShellGo), last push Dec 11 |
 <!-- BRIEFING:END -->
 
 </details>
@@ -190,15 +190,15 @@ impl Avenger for Dhivakar {
 
 <!-- LANGS:START -->
 <div align="center">
-  <sub>Code across 52 Dhiva Labs repositories, by size</sub><br/>
-  <img src="https://img.shields.io/badge/Dart-46.6%25-00B4AB?style=flat-square" alt="Dart" />
-  <img src="https://img.shields.io/badge/Rust-26.2%25-dea584?style=flat-square" alt="Rust" />
-  <img src="https://img.shields.io/badge/C-6.5%25-555555?style=flat-square" alt="C" />
-  <img src="https://img.shields.io/badge/TypeScript-4.3%25-3178c6?style=flat-square" alt="TypeScript" />
-  <img src="https://img.shields.io/badge/JavaScript-3.5%25-f1e05a?style=flat-square" alt="JavaScript" />
-  <img src="https://img.shields.io/badge/Python-2.7%25-3572A5?style=flat-square" alt="Python" />
-  <img src="https://img.shields.io/badge/Shell-2.6%25-89e051?style=flat-square" alt="Shell" />
-  <img src="https://img.shields.io/badge/Go-2.1%25-00ADD8?style=flat-square" alt="Go" />
+  <sub>Code across 53 Dhiva Labs repositories, by size</sub><br/>
+  <img src="https://img.shields.io/badge/Dart-43.7%25-00B4AB?style=flat-square" alt="Dart" />
+  <img src="https://img.shields.io/badge/Rust-24.4%25-dea584?style=flat-square" alt="Rust" />
+  <img src="https://img.shields.io/badge/JavaScript-9.7%25-f1e05a?style=flat-square" alt="JavaScript" />
+  <img src="https://img.shields.io/badge/C-6.0%25-555555?style=flat-square" alt="C" />
+  <img src="https://img.shields.io/badge/TypeScript-4.0%25-3178c6?style=flat-square" alt="TypeScript" />
+  <img src="https://img.shields.io/badge/Python-2.5%25-3572A5?style=flat-square" alt="Python" />
+  <img src="https://img.shields.io/badge/Shell-2.4%25-89e051?style=flat-square" alt="Shell" />
+  <img src="https://img.shields.io/badge/Go-2.0%25-00ADD8?style=flat-square" alt="Go" />
 </div>
 <!-- LANGS:END -->
 
@@ -211,14 +211,14 @@ impl Avenger for Dhivakar {
 ## ⚡ Recent Activity
 
 <!-- ACTIVITY:START -->
+- 🟣 **Merged** [Put the AI Bridge alias on the app itself in the Store package](https://github.com/Dhiva-Labs/SecureShellGo/pull/26) in [Dhiva-Labs/SecureShellGo](https://github.com/Dhiva-Labs/SecureShellGo) · <sub>Dec 11</sub>
+- 🟣 **Merged** [Release 1.9.0](https://github.com/Dhiva-Labs/SecureShellGo/pull/25) in [Dhiva-Labs/SecureShellGo](https://github.com/Dhiva-Labs/SecureShellGo) · <sub>Dec 11</sub>
+- 🟣 **Merged** [Bring back the missing upload buttons, connect a whole group, agent sign-in](https://github.com/Dhiva-Labs/SecureShellGo/pull/24) in [Dhiva-Labs/SecureShellGo](https://github.com/Dhiva-Labs/SecureShellGo) · <sub>Dec 11</sub>
 - 🔴 **Closed** [Fix QUIC use-after-free during handshake and mp4 heap buffer overflow](https://github.com/nginx/nginx/pull/2020) in [nginx/nginx](https://github.com/nginx/nginx) · <sub>Dec 9</sub>
 - 🟣 **Merged** [Replace the résumé page with the v3 résumé](https://github.com/dhivadhiva/dhivakar1010.com/pull/11) in [dhivadhiva/dhivakar1010.com](https://github.com/dhivadhiva/dhivakar1010.com) · <sub>Dec 6</sub>
 - 🟣 **Merged** [Let the job-flow test read jobs.json while Windows swaps it](https://github.com/Dhiva-Labs/SecureShellGo/pull/23) in [Dhiva-Labs/SecureShellGo](https://github.com/Dhiva-Labs/SecureShellGo) · <sub>Dec 3</sub>
 - 🟣 **Merged** [Release 1.8.2](https://github.com/Dhiva-Labs/SecureShellGo/pull/22) in [Dhiva-Labs/SecureShellGo](https://github.com/Dhiva-Labs/SecureShellGo) · <sub>Dec 3</sub>
 - 🟣 **Merged** [Draw the terminal key bar's arrows as icons](https://github.com/Dhiva-Labs/SecureShellGo/pull/21) in [Dhiva-Labs/SecureShellGo](https://github.com/Dhiva-Labs/SecureShellGo) · <sub>Dec 3</sub>
-- 🟣 **Merged** [Keep the remote desktop its size when the phone keyboard comes up](https://github.com/Dhiva-Labs/SecureShellGo/pull/20) in [Dhiva-Labs/SecureShellGo](https://github.com/Dhiva-Labs/SecureShellGo) · <sub>Dec 3</sub>
-- 🟣 **Merged** [Lay the remote desktop out sideways on a phone held sideways](https://github.com/Dhiva-Labs/SecureShellGo/pull/19) in [Dhiva-Labs/SecureShellGo](https://github.com/Dhiva-Labs/SecureShellGo) · <sub>Dec 3</sub>
-- 🟣 **Merged** [Add an organisation-wide FUNDING.yml](https://github.com/Dhiva-Labs/.github/pull/2) in [Dhiva-Labs/.github](https://github.com/Dhiva-Labs/.github) · <sub>Dec 1</sub>
 <!-- ACTIVITY:END -->
 
 <!-- ===== RELEASES ===== -->
@@ -227,12 +227,12 @@ impl Avenger for Dhivakar {
 <!-- RELEASES:START -->
 | Project | Release | Published |
 | --- | --- | --- |
-| [**SecureShellGo**](https://github.com/Dhiva-Labs/SecureShellGo) | [`v1.8.2`](https://github.com/Dhiva-Labs/SecureShellGo/releases/tag/v1.8.2) | Dec 3 |
+| [**Biclutch**](https://github.com/Dhiva-Labs/Biclutch) | [`v0.1.0`](https://github.com/Dhiva-Labs/Biclutch/releases/tag/v0.1.0) | Dec 11 |
+| [**SecureShellGo**](https://github.com/Dhiva-Labs/SecureShellGo) | [`v1.9.0`](https://github.com/Dhiva-Labs/SecureShellGo/releases/tag/v1.9.0) | Dec 11 |
 | [**DroidDeck**](https://github.com/Dhiva-Labs/DroidDeck) | [`v1.1.0`](https://github.com/Dhiva-Labs/DroidDeck/releases/tag/v1.1.0) | Dec 1 |
 | [**hopwyn**](https://github.com/Dhiva-Labs/hopwyn) | [`v0.3.1`](https://github.com/Dhiva-Labs/hopwyn/releases/tag/v0.3.1) | Nov 24 |
 | [**ApiWorkbench**](https://github.com/Dhiva-Labs/ApiWorkbench) | [`v1.5.0`](https://github.com/Dhiva-Labs/ApiWorkbench/releases/tag/v1.5.0) | Nov 20 |
 | [**NearShare**](https://github.com/Dhiva-Labs/NearShare) | [`v1.1.0`](https://github.com/Dhiva-Labs/NearShare/releases/tag/v1.1.0) | Nov 13 |
-| [**Cloakpaste**](https://github.com/Dhiva-Labs/Cloakpaste) | [`v0.1.2`](https://github.com/Dhiva-Labs/Cloakpaste/releases/tag/v0.1.2) | Nov 13 |
 <!-- RELEASES:END -->
 
 <!-- ===== FEATURED ===== -->
@@ -240,12 +240,12 @@ impl Avenger for Dhivakar {
 
 <!-- FEATURED:START -->
 <div align="center">
-  <a href="https://github.com/Dhiva-Labs/pq-tls-proxy"><img src="./profile/pin-1.svg" alt="pq-tls-proxy" /></a>
-  <a href="https://github.com/Dhiva-Labs/kilonova"><img src="./profile/pin-2.svg" alt="kilonova" /></a>
-  <a href="https://github.com/Dhiva-Labs/SecureShellGo"><img src="./profile/pin-3.svg" alt="SecureShellGo" /></a>
-  <a href="https://github.com/Dhiva-Labs/rover_explorer"><img src="./profile/pin-4.svg" alt="rover_explorer" /></a>
-  <a href="https://github.com/Dhiva-Labs/ApiWorkbench"><img src="./profile/pin-5.svg" alt="ApiWorkbench" /></a>
-  <a href="https://github.com/Dhiva-Labs/WinBridge"><img src="./profile/pin-6.svg" alt="WinBridge" /></a>
+  <a href="https://github.com/Dhiva-Labs/SecureShellGo"><img src="./profile/pin-1.svg" alt="SecureShellGo" /></a>
+  <a href="https://github.com/Dhiva-Labs/Biclutch"><img src="./profile/pin-2.svg" alt="Biclutch" /></a>
+  <a href="https://github.com/Dhiva-Labs/pq-tls-proxy"><img src="./profile/pin-3.svg" alt="pq-tls-proxy" /></a>
+  <a href="https://github.com/Dhiva-Labs/kilonova"><img src="./profile/pin-4.svg" alt="kilonova" /></a>
+  <a href="https://github.com/Dhiva-Labs/rover_explorer"><img src="./profile/pin-5.svg" alt="rover_explorer" /></a>
+  <a href="https://github.com/Dhiva-Labs/ApiWorkbench"><img src="./profile/pin-6.svg" alt="ApiWorkbench" /></a>
 </div>
 
 <p align="center"><sub>Picked daily: the six Dhiva Labs projects with the newest commits</sub></p>
