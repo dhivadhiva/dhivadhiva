@@ -693,7 +693,7 @@ def replace_block(text, tag, body):
     start, end = f"<!-- {tag}:START -->", f"<!-- {tag}:END -->"
     pattern = re.compile(re.escape(start) + r".*?" + re.escape(end), re.S)
     if not pattern.search(text):
-        sys.exit(f"README.md has no {start} ... {end} block")
+        return text  # README has no such block (hand-written README): leave it alone
     return pattern.sub(lambda _: f"{start}\n{body}\n{end}", text)
 
 
@@ -720,8 +720,8 @@ def main():
     found = heroes()
     text = replace_block(text, "HEROES", heroes_block(found))
     NUMBERS.write_text(json.dumps(stats, indent=2) + "\n", encoding="utf-8")
-    HUD.write_text(hud_svg(stats, recent, repos), encoding="utf-8")
-    README.write_text(text, encoding="utf-8")
+    if "<!-- " in text and ":START -->" in text:
+        README.write_text(text, encoding="utf-8")
 
     # Tell the workflow which repositories to render pin cards for.
     if os.environ.get("GITHUB_OUTPUT"):
