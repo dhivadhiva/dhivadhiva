@@ -9,7 +9,7 @@
         aria-labelledby="descId"
       >
         <title id="titleId">Dhivakar Rajaram&#39;s GitHub Stats, Rank: A-</title>
-        <desc id="descId">Total Stars Earned: 27, Total Commits  : 2179, Total PRs: 336, Total PRs Merged: 298, Merged PRs Percentage: 88.69, Total PRs Reviewed: 1, Total Issues: 65, Contributed to (last year): 67</desc>
+        <desc id="descId">Total Stars Earned: 27, Total Commits  : 2181, Total PRs: 336, Total PRs Merged: 298, Merged PRs Percentage: 88.69, Total PRs Reviewed: 1, Total Issues: 65, Contributed to (last year): 67</desc>
         <style>
           .header {
             font: 600 18px 'Segoe UI', Ubuntu, Sans-Serif;
@@ -73,7 +73,7 @@
         stroke-dashoffset: 251.32741228718345;
       }
       to {
-        stroke-dashoffset: 94.14554467088487;
+        stroke-dashoffset: 94.13273025808154;
       }
     }
   
