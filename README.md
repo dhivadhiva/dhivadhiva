@@ -11,7 +11,7 @@ mainnet, from transaction creation and wallet logic to the node's LMDB storage.
 I build AI-native: I design the system, drive coding agents through the implementation, review every change
 and own the tests.
 
-<a href="https://dhivalabs.com"><img src="assets/doomsday/board.svg" width="100%" alt="14 pull requests merged upstream, 50+ projects, 12 Snap Store apps, 788 devices a week, 93 countries, 5 years shipping"></a>
+<a href="https://dhivalabs.com"><picture><source media="(max-width: 640px)" srcset="https://github.com/dhivadhiva/dhivadhiva/raw/main/assets/doomsday/board-narrow.svg"><img src="assets/doomsday/board.svg" width="100%" alt="14 pull requests merged upstream, 50+ projects, 12 Snap Store apps, 788 devices a week, 93 countries, 5 years shipping"></picture></a>
 
 <a href="https://github.com/search?type=pullrequests&q=author%3Adhivadhiva+type%3Apr+is%3Amerged+-org%3ADhiva-Labs+-user%3Adhivadhiva"><img src="assets/doomsday/h-upstream.svg" width="100%" alt="01 Merged upstream"></a>
 
