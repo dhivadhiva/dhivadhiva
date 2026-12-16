@@ -23,14 +23,14 @@ and own the tests.
 [14 pull requests](https://github.com/search?type=pullrequests&q=author%3Adhivadhiva+type%3Apr+is%3Amerged+-org%3ADhiva-Labs+-user%3Adhivadhiva) merged into projects I don't maintain,
 and [more in review](https://github.com/search?type=pullrequests&q=author%3Adhivadhiva+type%3Apr+is%3Aopen+-org%3ADhiva-Labs+-user%3Adhivadhiva) at google/nearby, google/safe-bindings, Monero and microsoft/vscode-cmake-tools.
 
-| Project | Merged | What I fixed |
-|:--|:-:|:--|
-| [**vtnerd/monero-lws**](https://github.com/vtnerd/monero-lws)<br><sub>Monero light-wallet server</sub> | [8](https://github.com/vtnerd/monero-lws/pulls?q=is%3Apr+author%3Adhivadhiva+is%3Amerged) | Rescan and import correctness, per-account payment-ID decryption, websocket and <code>EINTR</code> fixes, admin webhooks, CI |
-| [**google/safe-bindings**](https://github.com/google/safe-bindings)<br><sub>Google's C++ wrappers for Rust libraries</sub> | [2](https://github.com/google/safe-bindings/pulls?q=is%3Apr+author%3Adhivadhiva+is%3Amerged) | Memory safety: tie the lifetimes of regex results to the text they borrow |
-| [**rust-lang/cargo**](https://github.com/rust-lang/cargo)<br><sub>The Rust package manager</sub> | [1](https://github.com/rust-lang/cargo/pulls?q=is%3Apr+author%3Adhivadhiva+is%3Amerged) | Git checkouts with long paths |
-| [**seraphis-migration/monero**](https://github.com/seraphis-migration/monero)<br><sub>Monero FCMP++</sub> | [1](https://github.com/seraphis-migration/monero/pulls?q=is%3Apr+author%3Adhivadhiva+is%3Amerged) | FCMP++ data in <code>rctSig</code> JSON serialization |
-| [**google/crubit**](https://github.com/google/crubit)<br><sub>C++/Rust bindings generator</sub> | [1](https://github.com/google/crubit/pulls?q=is%3Apr+author%3Adhivadhiva+is%3Amerged) | Documentation fix |
-| [**unstablebuild/rune**](https://github.com/unstablebuild/rune)<br><sub>Rune IDE</sub> | [1](https://github.com/unstablebuild/rune/pulls?q=is%3Apr+author%3Adhivadhiva+is%3Amerged) | Build on platforms other than Linux and macOS |
+| Project | What I fixed |
+|:--|:--|
+| [**vtnerd/monero-lws**](https://github.com/vtnerd/monero-lws)<br><sub>Monero light-wallet server · [8 merged](https://github.com/vtnerd/monero-lws/pulls?q=is%3Apr+author%3Adhivadhiva+is%3Amerged)</sub> | Rescan and import correctness, per-account payment-ID decryption, websocket and <code>EINTR</code> fixes, admin webhooks, CI |
+| [**google/safe-bindings**](https://github.com/google/safe-bindings)<br><sub>Google's C++ wrappers for Rust libraries · [2 merged](https://github.com/google/safe-bindings/pulls?q=is%3Apr+author%3Adhivadhiva+is%3Amerged)</sub> | Memory safety: tie the lifetimes of regex results to the text they borrow |
+| [**rust-lang/cargo**](https://github.com/rust-lang/cargo)<br><sub>The Rust package manager · [1 merged](https://github.com/rust-lang/cargo/pulls?q=is%3Apr+author%3Adhivadhiva+is%3Amerged)</sub> | Git checkouts with long paths |
+| [**seraphis-migration/monero**](https://github.com/seraphis-migration/monero)<br><sub>Monero FCMP++ · [1 merged](https://github.com/seraphis-migration/monero/pulls?q=is%3Apr+author%3Adhivadhiva+is%3Amerged)</sub> | FCMP++ data in <code>rctSig</code> JSON serialization |
+| [**google/crubit**](https://github.com/google/crubit)<br><sub>C++/Rust bindings generator · [1 merged](https://github.com/google/crubit/pulls?q=is%3Apr+author%3Adhivadhiva+is%3Amerged)</sub> | Documentation fix |
+| [**unstablebuild/rune**](https://github.com/unstablebuild/rune)<br><sub>Rune IDE · [1 merged](https://github.com/unstablebuild/rune/pulls?q=is%3Apr+author%3Adhivadhiva+is%3Amerged)</sub> | Build on platforms other than Linux and macOS |
 
 ### Shipped
 
