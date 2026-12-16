@@ -109,7 +109,7 @@
         y="0"
         class="header"
         data-testid="header"
-      >pq-tls-proxy</text>
+      >Biclutch</text>
     </g>
       </g>
     
@@ -122,14 +122,14 @@
     
 
     <text class="description" x="25" y="-5"> 
-      <tspan dy="1.2em" x="25">Drop-in hybrid post-quantum TLS (X25519MLKEM768)</tspan><tspan dy="1.2em" x="25">reverse proxy and sidecar for existing apps. No code...</tspan>
+      <tspan dy="1.2em" x="25">Desktop browser where you browse and sign in yourself, and</tspan><tspan dy="1.2em" x="25">AI agents continue in your session without your passwords.</tspan>
     </text>
 
     <g transform="translate(30, 65)">
       <g transform="translate(0, 0)">
     <g data-testid="primary-lang">
-      <circle data-testid="lang-color" cx="0" cy="-5" r="6" fill="#00ADD8" />
-      <text data-testid="lang-name" class="gray" x="15">Go</text>
+      <circle data-testid="lang-color" cx="0" cy="-5" r="6" fill="#f1e05a" />
+      <text data-testid="lang-name" class="gray" x="15">JavaScript</text>
     </g>
     </g>
     </g>
