@@ -34,12 +34,12 @@ and [more in review](https://github.com/search?type=pullrequests&q=author%3Adhiv
 
 ### Shipped
 
-<table>
+<table width="100%">
 <tr>
 <td width="72" align="center"><img src="assets/icons/secureshellgo.png" width="48" height="48" alt="SecureShell Go icon"></td>
 <td>
 <b><a href="https://github.com/Dhiva-Labs/SecureShellGo">SecureShell Go</a></b> · SSH client for Android, Windows, Linux and macOS<br>
-<sub>Terminal, SFTP, port forwarding, jump hosts and remote desktop over SSH, a Mosh client written from scratch, post-quantum key exchange. Dart and Flutter.</sub><br>
+Terminal, SFTP, port forwarding, jump hosts and remote desktop over SSH, a Mosh client written from scratch, post-quantum key exchange. Dart and Flutter.<br>
 <a href="https://play.google.com/store/apps/details?id=com.dhivalabs.secure_shell_go"><img alt="Google Play" src="https://img.shields.io/badge/Google_Play-01875F?style=flat-square&logo=googleplay&logoColor=white"></a> <a href="https://apps.microsoft.com/detail/9N8MC5KC6XXL"><img alt="Microsoft Store" src="https://img.shields.io/badge/Microsoft_Store-0067B8?style=flat-square&logo=data%3Aimage%2Fsvg%2Bxml%3Bbase64%2CPHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCI%2BPHBhdGggZmlsbD0iI2ZmZiIgZD0iTTIgMmg5LjV2OS41SDJ6TTEyLjUgMkgyMnY5LjVoLTkuNXpNMiAxMi41aDkuNVYyMkgyek0xMi41IDEyLjVIMjJWMjJoLTkuNXoiLz48L3N2Zz4%3D"></a> <a href="https://snapcraft.io/secureshellgo"><img alt="Snap Store" src="https://img.shields.io/badge/Snap_Store-0E8420?style=flat-square&logo=snapcraft&logoColor=white"></a> <a href="https://launchpad.net/~dhiva-labs/+archive/ubuntu/apps"><img alt="Ubuntu PPA" src="https://img.shields.io/badge/Ubuntu_PPA-E95420?style=flat-square&logo=ubuntu&logoColor=white"></a>
 </td>
 </tr>
@@ -47,7 +47,7 @@ and [more in review](https://github.com/search?type=pullrequests&q=author%3Adhiv
 <td width="72" align="center"><img src="assets/icons/apiworkbench.png" width="48" height="48" alt="ApiWorkbench icon"></td>
 <td>
 <b><a href="https://github.com/Dhiva-Labs/ApiWorkbench">ApiWorkbench</a></b> · API client for Linux, Windows and Android<br>
-<sub>REST, GraphQL, gRPC, WebSocket, SSE and MQTT. OpenAPI and Postman import, tests, load testing and a command-line runner for CI.</sub><br>
+REST, GraphQL, gRPC, WebSocket, SSE and MQTT. OpenAPI and Postman import, tests, load testing and a command-line runner for CI.<br>
 <a href="https://play.google.com/store/apps/details?id=com.dhivalabs.api_workbench"><img alt="Google Play" src="https://img.shields.io/badge/Google_Play-01875F?style=flat-square&logo=googleplay&logoColor=white"></a> <a href="https://snapcraft.io/apiworkbench"><img alt="Snap Store" src="https://img.shields.io/badge/Snap_Store-0E8420?style=flat-square&logo=snapcraft&logoColor=white"></a> <a href="https://launchpad.net/~dhiva-labs/+archive/ubuntu/apps"><img alt="Ubuntu PPA" src="https://img.shields.io/badge/Ubuntu_PPA-E95420?style=flat-square&logo=ubuntu&logoColor=white"></a>
 </td>
 </tr>
@@ -55,7 +55,7 @@ and [more in review](https://github.com/search?type=pullrequests&q=author%3Adhiv
 <td width="72" align="center"><img src="assets/icons/diskrescue.png" width="48" height="48" alt="DiskRescue icon"></td>
 <td>
 <b><a href="https://github.com/Dhiva-Labs/DiskRescue">DiskRescue</a></b> · Drive imaging and photo/video recovery in Rust<br>
-<sub>Copies failing disks and SD cards, recovers deleted photos and videos, repairs damaged JPEG, PNG, MP4 and AVI files. 1,600+ tests.</sub><br>
+Copies failing disks and SD cards, recovers deleted photos and videos, repairs damaged JPEG, PNG, MP4 and AVI files. 1,600+ tests.<br>
 <a href="https://launchpad.net/~dhiva-labs/+archive/ubuntu/apps"><img alt="Ubuntu PPA" src="https://img.shields.io/badge/Ubuntu_PPA-E95420?style=flat-square&logo=ubuntu&logoColor=white"></a> <a href="https://github.com/Dhiva-Labs/DiskRescue/releases"><img alt="Releases" src="https://img.shields.io/badge/Releases-24292F?style=flat-square&logo=github&logoColor=white"></a>
 </td>
 </tr>
@@ -63,15 +63,15 @@ and [more in review](https://github.com/search?type=pullrequests&q=author%3Adhiv
 <td width="72" align="center"><img src="assets/icons/dl-prism.png" width="48" height="48" alt="DL Prism icon"></td>
 <td>
 <b><a href="https://github.com/Dhiva-Labs/dl_prism">DL Prism</a></b> · Local-first LLM gateway in Go<br>
-<sub>One OpenAI-compatible endpoint for every model: policy routing, failover, cost budgets and an MCP server.</sub><br>
-<a href="https://github.com/Dhiva-Labs/dl_prism/releases"><img alt="Releases" src="https://img.shields.io/badge/Releases-24292F?style=flat-square&logo=github&logoColor=white"></a> <a href="https://addons.mozilla.org/en-US/firefox/addon/dl-prism-companion/"><img alt="Firefox Add-ons" src="https://img.shields.io/badge/Firefox_Add--ons-FF7139?style=flat-square&logo=firefoxbrowser&logoColor=white"></a>
+One OpenAI-compatible endpoint for every model: policy routing, failover, cost budgets and an MCP server.<br>
+<a href="https://addons.mozilla.org/en-US/firefox/addon/dl-prism-companion/"><img alt="Firefox Add-ons" src="https://img.shields.io/badge/Firefox_Add--ons-FF7139?style=flat-square&logo=firefoxbrowser&logoColor=white"></a> <a href="https://github.com/Dhiva-Labs/dl_prism/releases"><img alt="Releases" src="https://img.shields.io/badge/Releases-24292F?style=flat-square&logo=github&logoColor=white"></a>
 </td>
 </tr>
 <tr>
 <td width="72" align="center"><img src="assets/icons/kilonova.png" width="48" height="48" alt="Kilonova icon"></td>
 <td>
 <b><a href="https://github.com/Dhiva-Labs/kilonova">Kilonova</a></b> · Monero wallet for Linux, Windows and Android<br>
-<sub>Rust core over FFI and WebAssembly, full-node or light-wallet sync.</sub><br>
+Rust core over FFI and WebAssembly, full-node or light-wallet sync.<br>
 <a href="https://addons.mozilla.org/en-US/firefox/addon/kilonova/"><img alt="Firefox Add-ons" src="https://img.shields.io/badge/Firefox_Add--ons-FF7139?style=flat-square&logo=firefoxbrowser&logoColor=white"></a> <a href="https://github.com/Dhiva-Labs/kilonova/releases"><img alt="Releases" src="https://img.shields.io/badge/Releases-24292F?style=flat-square&logo=github&logoColor=white"></a>
 </td>
 </tr>
