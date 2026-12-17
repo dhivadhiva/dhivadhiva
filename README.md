@@ -11,17 +11,18 @@ mainnet, from transaction creation and wallet logic to the node's LMDB storage.
 I build AI-native: I design the system, drive coding agents through the implementation, review every change
 and own the tests.
 
-<a href="https://dhivalabs.com"><picture><source media="(max-width: 640px)" srcset="https://github.com/dhivadhiva/dhivadhiva/raw/main/assets/doomsday/board-narrow.svg"><img src="assets/doomsday/board.svg" width="100%" alt="14 pull requests merged upstream, 50+ projects, 12 Snap Store apps, 788 devices a week, 93 countries, 5 years shipping"></picture></a>
+<a href="https://dhivalabs.com"><picture><source media="(max-width: 640px)" srcset="https://github.com/dhivadhiva/dhivadhiva/raw/main/assets/doomsday/board-narrow.svg"><img src="assets/doomsday/board.svg" width="100%" alt="15 pull requests merged upstream, 50+ projects, 12 Snap Store apps, 826 weekly Snap users, 94 countries, 5 years shipping"></picture></a>
 
 <a href="https://github.com/search?type=pullrequests&q=author%3Adhivadhiva+type%3Apr+is%3Amerged+-org%3ADhiva-Labs+-user%3Adhivadhiva"><img src="assets/doomsday/h-upstream.svg" width="100%" alt="01 Merged upstream"></a>
 
-[14 pull requests](https://github.com/search?type=pullrequests&q=author%3Adhivadhiva+type%3Apr+is%3Amerged+-org%3ADhiva-Labs+-user%3Adhivadhiva) merged into projects I don't maintain,
-and [more in review](https://github.com/search?type=pullrequests&q=author%3Adhivadhiva+type%3Apr+is%3Aopen+-org%3ADhiva-Labs+-user%3Adhivadhiva) at google/nearby, google/safe-bindings, Monero and microsoft/vscode-cmake-tools.
+[15 pull requests](https://github.com/search?type=pullrequests&q=author%3Adhivadhiva+type%3Apr+is%3Amerged+-org%3ADhiva-Labs+-user%3Adhivadhiva) merged into projects I don't maintain,
+and [more in review](https://github.com/search?type=pullrequests&q=author%3Adhivadhiva+type%3Apr+is%3Aopen+-org%3ADhiva-Labs+-user%3Adhivadhiva) at google/nearby, google/safe-bindings, Monero, Discord and Coinbase.
 
 | Project | What I fixed |
 |:--|:--|
 | [**vtnerd/monero-lws**](https://github.com/vtnerd/monero-lws)<br><sub>Monero light-wallet server · [8 merged](https://github.com/vtnerd/monero-lws/pulls?q=is%3Apr+author%3Adhivadhiva+is%3Amerged)</sub> | Rescan and import correctness, per-account payment-ID decryption, websocket and <code>EINTR</code> fixes, admin webhooks, CI |
 | [**google/safe-bindings**](https://github.com/google/safe-bindings)<br><sub>Google's C++ wrappers for Rust libraries · [2 merged](https://github.com/google/safe-bindings/pulls?q=is%3Apr+author%3Adhivadhiva+is%3Amerged)</sub> | Memory safety: tie the lifetimes of regex results to the text they borrow |
+| [**microsoft/vscode-cmake-tools**](https://github.com/microsoft/vscode-cmake-tools)<br><sub>CMake Tools for VS Code · [1 merged](https://github.com/microsoft/vscode-cmake-tools/pulls?q=is%3Apr+author%3Adhivadhiva+is%3Amerged)</sub> | Build-before-run skipped the build when relaunching within 10 seconds |
 | [**rust-lang/cargo**](https://github.com/rust-lang/cargo)<br><sub>The Rust package manager · [1 merged](https://github.com/rust-lang/cargo/pulls?q=is%3Apr+author%3Adhivadhiva+is%3Amerged)</sub> | Git checkouts with long paths |
 | [**seraphis-migration/monero**](https://github.com/seraphis-migration/monero)<br><sub>Monero FCMP++ · [1 merged](https://github.com/seraphis-migration/monero/pulls?q=is%3Apr+author%3Adhivadhiva+is%3Amerged)</sub> | FCMP++ data in <code>rctSig</code> JSON serialization |
 | [**google/crubit**](https://github.com/google/crubit)<br><sub>C++/Rust bindings generator · [1 merged](https://github.com/google/crubit/pulls?q=is%3Apr+author%3Adhivadhiva+is%3Amerged)</sub> | Documentation fix |
@@ -73,7 +74,7 @@ Rust core over FFI and WebAssembly, full-node or light-wallet sync.<br>
 </table>
 
 These five and the rest of my 50+ projects are at [Dhiva-Labs](https://github.com/Dhiva-Labs) and [dhivalabs.com](https://dhivalabs.com):
-two apps live on Google Play and 12 on the Snap Store, used on 788 devices a week in 93 countries.
+two apps live on Google Play and 12 on the Snap Store, with 826 weekly Snap users in 94 countries.
 
 <img src="assets/doomsday/h-stack.svg" width="100%" alt="03 Stack">
 

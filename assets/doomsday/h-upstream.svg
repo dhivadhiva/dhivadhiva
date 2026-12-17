@@ -25,7 +25,7 @@
 <rect x="108" y="22" width="2" height="48" fill="#173325"/>
 <text x="132" y="63" class="d" font-size="46" fill="#EEF4F1" letter-spacing="2.5">MERGED UPSTREAM</text>
 <circle class="blink" cx="1164" cy="46" r="6" fill="#39E58C"/>
-<text x="1144" y="53" class="m" font-size="19" fill="#9AA9A2" text-anchor="end" letter-spacing="2.5">GOOGLE · RUST · MONERO</text>
+<text x="1144" y="53" class="m" font-size="19" fill="#9AA9A2" text-anchor="end" letter-spacing="2.5">GOOGLE · MICROSOFT · RUST · MONERO</text>
 <rect x="0" y="90" width="1200" height="2" fill="#173325"/>
 <rect class="scan" x="0" y="89" width="300" height="3" fill="url(#sweep)"/>
 </g>
